@@ -1,9 +1,9 @@
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>
 
-#define DHTPIN    A0
-#define DHTTYPE   DHT11
-#define RELAY_PIN 2
+#define DHTPIN    2
+#define DHTTYPE   DHT22
+#define RELAY_PIN 3
 
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 DHT dht(DHTPIN, DHTTYPE);
