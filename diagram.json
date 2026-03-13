@@ -28,6 +28,7 @@
     [ "relay1:VCC", "bb1:tp.4",  "red",    [ "h0" ] ],
     [ "relay1:GND", "bb1:tn.4",  "black",  [ "h0" ] ],
     [ "relay1:IN",  "uno:3",     "orange", [ "h0" ] ],
+    [ "relay1:COM", "bb1:tp.6",  "red",    [ "h0" ] ],
 
     [ "lcd1:GND",  "bb1:tn.3",   "black",  [ "h0" ] ],
     [ "lcd1:VCC",  "bb1:tp.3",   "red",    [ "h0" ] ],
@@ -36,7 +37,10 @@
 
     [ "relay1:NO", "led1:A",     "blue",   [] ],
     [ "led1:K",    "r1:1",       "blue",   [] ],
-    [ "r1:2",      "bb1:tn.6",   "black",  [] ]
+    [ "r1:2",      "bb1:tn.6",   "black",  [] ],
+
+    [ "bb1:tp.6",  "bb1:tp.1",   "red",    [] ],
+    [ "bb1:tn.6",  "bb1:tn.1",   "black",  [] ]
   ],
   "dependencies": {}
 }

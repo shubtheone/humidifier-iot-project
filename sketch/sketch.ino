@@ -11,7 +11,7 @@ DHT dht(DHTPIN, DHTTYPE);
 void setup() {
   Serial.begin(9600);
   pinMode(RELAY_PIN, OUTPUT);
-  digitalWrite(RELAY_PIN, HIGH); // Relay OFF at start (active LOW)
+  digitalWrite(RELAY_PIN, LOW); // Relay OFF at start (active HIGH in Wokwi)
   
   dht.begin();
   lcd.init();
@@ -48,13 +48,13 @@ void loop() {
   Serial.print("Temp: ");   Serial.print(temp);   Serial.println(" C");
   Serial.print("Humid: ");  Serial.print(humid);  Serial.println(" %");
 
-  // Spray ON if humidity drops below 80%
-  if (humid < 80) {
-    digitalWrite(RELAY_PIN, LOW);  // Relay ON
+  // Humidifier (LED) ON if humidity above 80%
+  if (humid > 80) {
+    digitalWrite(RELAY_PIN, HIGH);  // Relay ON (active HIGH in Wokwi)
     lcd.setCursor(15, 1);
     lcd.print("*");
   } else {
-    digitalWrite(RELAY_PIN, HIGH); // Relay OFF
+    digitalWrite(RELAY_PIN, LOW); // Relay OFF
     lcd.setCursor(15, 1);
     lcd.print(" ");
   }
