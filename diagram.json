@@ -35,8 +35,8 @@
     [ "lcd1:SDA",  "uno:A4",     "purple", [ "h0" ] ],
     [ "lcd1:SCL",  "uno:A5",     "white",  [ "h0" ] ],
 
-    [ "relay1:NO", "led1:A",     "blue",   [] ],
-    [ "led1:K",    "r1:1",       "blue",   [] ],
+    [ "uno:3",     "led1:A",     "blue",   [] ],
+    [ "led1:C",    "r1:1",       "blue",   [] ],
     [ "r1:2",      "bb1:tn.6",   "black",  [] ],
 
     [ "bb1:tp.6",  "bb1:tp.1",   "red",    [] ],
